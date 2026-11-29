@@ -98,4 +98,4 @@ Data Science & AI Intern — InternCircle
 - **GitHub:** [PrinceKumarcs33](https://github.com/PrinceKumarcs33)
 - **Repository:** https://github.com/PrinceKumarcs33/project-05-streamlit-app
 - ## Live Demo
-- **Deployed App:** https://project-05-app-app-6ebvfvr7r2mdcirpggri2y.streamlit.app
+- **Deployed App:** https://project-05-app-app-6ebvfvr7r2mdcirpggrl2y.streamlit.app
